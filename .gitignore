@@ -1,0 +1,8 @@
+# Raw source papers — copyrighted (IEEE/arXiv) and large; do not publish
+raw/*.pdf
+raw/**/*.pdf
+
+# OS / editor cruft
+.DS_Store
+.obsidian/
+*.swp
